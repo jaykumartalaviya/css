@@ -1,0 +1,19 @@
+body{
+
+    background-color: bisque;
+}
+
+
+p{
+    width: 900px;
+    color: blue;
+    text-align: justify;
+    text-decoration: double;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 10px lightblue;
+    text-decoration: underline;
+    line-height: 1.4;
+    letter-spacing: 2;
+    word-break: 2;
+    text-indent: 50px;
+}

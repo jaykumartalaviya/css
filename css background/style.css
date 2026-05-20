@@ -1,0 +1,36 @@
+body{
+    background-color: burlywood;
+}
+
+body{
+    background-color: burlywood;
+}
+
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-image: radial-gradient(rgb(179, 255, 0), rgb(0, 255, 191), skyblue);
+}
+
+.box-2{
+    height: 500px;
+    width: 500px;
+    background-image: url("https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=clouds-cloudy-countryside-236047.jpg&fm=jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: contain;
+    background-clip: content-box;
+    border: 10px dotted black;
+}
+
+.box-23{
+    height: 500px;
+    width: 500px;
+    background-image: url("https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=clouds-cloudy-countryside-236047.jpg&fm=jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    border: 10px dotted yellow;
+   
+}
