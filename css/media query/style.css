@@ -1,0 +1,214 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.col-1{
+    width: 8.33%;
+}
+
+a{
+    display: inline;
+    text-decoration: none;
+}
+
+li{
+    list-style-type: none;
+}
+
+.col-2{
+    width: 16.66%;
+}
+
+.col-3{
+    width: 25%;
+}
+
+.col-4{
+    width: 33.33%;
+}
+
+.col-5{
+    width: 41.66%;
+}
+
+.col-6{
+    width: 50%;
+}
+
+.col-7{
+    width: 58.33%;
+}
+
+.col-8{
+    width: 66.66%;
+}
+
+.col-9{
+    width: 75%;
+}
+
+.col-10{
+    width: 83.33%;
+}
+
+.col-11{
+    width: 91.66%;
+}
+
+.col-12{
+    width: 100%;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+}
+
+.menu{
+    background-color:#f44336 ;
+    box-shadow: 2px 2px 8px black;
+      
+}
+
+ .menu ul {
+    display: flex;
+}
+
+.menu ul li{
+    padding: 0px 30px;
+}
+
+.menu ul a{
+    color: black;
+    padding: 20px 20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    color: white;
+}
+
+.menu ul a:nth-child(1){
+    background-color: #fff;
+    color: black;
+}
+
+.menu ul a:nth-child(1):hover{
+    background-color: #dad7d7;
+}
+
+
+.menu ul a:hover{
+    background-color: #fff;
+    color: black;
+}
+
+.hero-section{
+    background-color: #f44336 ;
+    padding: 100px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-section h1{
+    font-size: 64px;
+    padding: 20px 0px;
+    color: #fff;
+}
+
+.hero-section p{
+    font-size: 18px;
+    padding: 40px 0px;
+    color: #fff;
+}
+
+.hero-section a{
+    padding: 10px 20px;
+    background-color: black;
+    font-size: 20px;
+    color: #fff;
+     font-family: "Montserrat", sans-serif;
+}
+
+.info-1{
+    padding: 0px 100px;
+}
+
+.arow{
+    padding: 20px 40px;
+}
+
+.arow h3{
+    font-size: 36px;
+    font-family: "Montserrat", sans-serif;
+    padding: 10px 0px;
+    font-weight: 100;
+}
+
+.arow h4{
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    padding: 32px 0px;
+    font-weight: 100;
+    word-spacing: 3px;
+    letter-spacing: 2px;
+}
+
+.arow p{
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    padding: 2px 0px;
+    font-weight: 100;
+    word-spacing: 3px;
+    letter-spacing: 2px;
+}
+
+.sec-1{
+    display: flex;
+}
+
+.logo i{
+    font-size: 200px;
+    color: #f44336;
+    padding: 80px 60px;
+}
+
+.info-2{
+     padding: 0px 100px;
+     background-color: #f1f1f1;
+}
+
+.life{
+    padding: 64px 16px;
+    background-color: #858282;
+    color: #fff;
+    display: flex;
+     justify-content:center ;  
+}
+
+.life p{
+    font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.icons{
+    padding: 64px 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.icons i{
+    padding: 32px 0px;
+    font-size: 24px;
+     color:  rgb(143, 138, 138);
+}
+
+.social p{
+    display: flex;
+    justify-content: center;
+    color: rgb(143, 138, 138);
+    padding-bottom: 10px;
+}

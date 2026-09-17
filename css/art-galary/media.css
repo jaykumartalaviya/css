@@ -1,0 +1,20 @@
+/* sm */
+@media(max-width:576px){
+  
+}
+
+
+/* md */
+@media(min-width: 577px)and(max-width:768px){
+
+}
+
+/* ld */
+@media(min-width: 769px)and(max-width:992px){
+  
+}
+
+/* eld */
+@media(min-width:993px){
+  
+}

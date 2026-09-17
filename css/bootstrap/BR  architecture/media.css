@@ -1,0 +1,13 @@
+.lable a{
+    font-size: 50px;
+}
+
+@media (max-width: 576px){
+    .lable a{
+        font-size: 20px;
+    }
+
+    .project-img{
+        width: 100%;
+    }
+}
